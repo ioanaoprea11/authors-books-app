@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "OKCPquZimSSfLiT6ZFgS1xLwZxFfedMUW7jHIglkpSI=",
+  "Source": "AuthorsBooksApp.API",
+  "BasePath": "_content/AuthorsBooksApp.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

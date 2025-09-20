@@ -1,0 +1,175 @@
+/* Login.module.css */
+
+/* Font general */
+.loginPage {
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+  background: url("../assets/login_background.jpg") no-repeat center center;
+  background-size: cover;
+  background-attachment: scroll;
+  margin: 0;
+}
+
+/* Card stil glass cu culorile tale */
+.loginCard {
+  background: rgba(99, 0, 36, 0.4); /* Caput Mortuum transparent */
+  backdrop-filter: blur(15px);
+  padding: 40px 30px;
+  border-radius: 20px;
+  max-width: 400px;
+  width: 45%;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  border: 2px solid rgba(210, 180, 140, 0.3); /* Tan pentru border */
+}
+
+/* Titlu login */
+.loginTitle {
+  font-size: 28px;
+  margin-top: 5px;
+  margin-bottom: 20px;
+  color: #D2B48C; /* Tan */
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+  font-weight: 600;
+}
+
+/* Grup input */
+.inputGroup {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.loginInput {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid rgba(210, 180, 140, 0.3); /* Tan border */
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+
+.loginInput:focus {
+  border-color: #D2B48C; /* Tan la focus */
+  box-shadow: 0 0 0 3px rgba(210, 180, 140, 0.2);
+}
+
+.loginInput::placeholder {
+  color: rgba(210, 180, 140, 0.8); /* Tan pentru placeholder */
+}
+
+/* Buton eye pentru password */
+.eyeButton {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #D2B48C; /* Tan */
+  cursor: pointer;
+  font-size: 0.9rem;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.eyeButton:hover {
+  background-color: rgba(210, 180, 140, 0.2);
+}
+
+
+/* Login button */
+.loginButton {
+  width: 100%;
+  background-color: #630024; /* Caput Mortuum */
+  color: white;
+  border: 1px solid #D2B48C; /* Tan border */
+  border-radius: 999px;
+  padding: 12px 24px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+  margin-bottom: 1.5rem;
+}
+
+.loginButton:hover {
+  background-color: #6F4E37; /* Coffee la hover */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(99, 0, 36, 0.4);
+}
+
+.loginButton:active {
+  transform: translateY(0);
+}
+
+/* HR separator */
+.loginCard hr {
+  margin: 30px 0;
+  border: none;
+  border-top: 1px solid rgba(210, 180, 140, 0.3); /* Tan */
+}
+
+/* Register link */
+.registerLink {
+  font-size: 14px;
+  color: rgba(210, 180, 140, 0.9); /* Tan */
+  margin: 0;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.registerLink span {
+  font-weight: bold;
+  cursor: pointer;
+  color: #ffffff;
+  text-decoration: underline;
+  transition: color 0.2s ease;
+}
+
+.registerLink span:hover {
+  color: #D2B48C; /* Tan la hover */
+}
+
+/* Error container */
+.errorContainer {
+  margin-top: 10px;
+  background: rgba(39, 0, 0, 0.829);
+  color: #ff4d4d;
+  border: 1px solid #ff4d4d;
+  border-radius: 12px;
+  padding: 1.5rem 2rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(5px);
+  width: fit-content;
+  max-width: 90%;
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+  .loginCard {
+    width: 90%;
+    padding: 30px 20px;
+  }
+  
+  .loginTitle {
+    font-size: 24px;
+  }
+}

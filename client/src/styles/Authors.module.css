@@ -1,0 +1,220 @@
+.authorsPage {
+  min-height: 100vh;
+  display: flex;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  background: url("../assets/dashboard_background.jpg") no-repeat center center;
+  background-size: cover;
+}
+
+.pageContentOpen{
+  flex-grow: 1;
+  padding: 40px 20px;
+  overflow-y: auto;
+  margin-left: 8%;
+  transition: margin-left 0.3s ease;
+  width: 92%;
+}
+
+.pageContentClosed{
+  flex-grow: 1;
+  padding: 40px 20px;
+  overflow-y: auto;
+  margin-left: 4%;
+  transition: margin-left 0.3s ease;
+  width: 96%;
+}
+
+.title {
+  font-size: 36px;
+  margin-bottom: 24px;
+  margin-top: 16px;
+  color: #E9CFA3; /* lighter Tan */
+  text-shadow: 0 0 6px rgba(13, 8, 0, 0.7), 2px 2px 5px rgba(0,0,0,0.8);
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 31px 20px 31px;
+}
+
+.searchBar {
+  padding: 12px 18px;
+  border-radius: 14px;
+  border: 1px solid #D2B48C;
+  background: rgba(255, 255, 255, 0.18);
+  color: white;
+  font-size: 16px;
+  outline: none;
+  width: 420px;
+  box-shadow: 0 0 10px rgba(210, 180, 140, 0.2);
+}
+
+.searchBar::placeholder { color: rgba(255, 239, 210, 0.95); }
+
+.addButton {
+  padding: 10px 18px;
+  background-color: #630024;
+  color: white;
+  border: 1px solid #D2B48C;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.addButton:hover { background-color: #652b2b; }
+
+.section {
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.section h2 {
+  margin: 0 0 16px 31px;
+  font-size: 26px;
+  color: #E9CFA3; /* lighter Tan */
+  text-shadow: 0 0 6px rgba(13, 8, 0, 0.7), 2px 2px 5px rgba(0,0,0,0.8);
+}
+
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  margin: 8px 31px 0 31px; /* a little more air under heading */
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(250, 219, 171, 0.88);
+  border-radius: 16px;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  backdrop-filter: blur(8px);
+  height: 120px;
+  box-sizing: border-box;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+  border-color: rgba(250, 219, 171, 0.98);
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: rgba(210, 180, 140, 0.25);
+  border: 1px solid rgba(210, 180, 140, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(85, 0, 31, 0.9);
+  font-weight: 700;
+}
+
+.card h3 { margin: 0; color: rgba(85, 0, 31, 0.881); font-size: 18px; }
+.card p { margin: 0; color: #ddd; font-size: 14px; }
+
+.profileImage {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid rgba(210, 180, 140, 0.6);
+}
+
+.nationality {
+  color: #D2B48C !important;
+  font-weight: 500;
+}
+
+.description {
+  color: #f0e9e9 !important;
+  font-size: 12px !important;
+  margin-top: 4px !important;
+  line-height: 1.3;
+}
+
+.loadingContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  color: #D2B48C;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid rgba(210, 180, 140, 0.3);
+  border-top: 4px solid #D2B48C;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 16px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.errorContainer {
+  background: rgba(39, 0, 0, 0.65);
+  color: #ff7a7a;
+  border: 1px solid #be0000;
+  border-radius: 12px;
+  padding: 1rem 1.4rem;
+  margin: 20px 31px;
+  text-align: center;
+}
+
+.emptyContainer {
+  background: rgba(0, 0, 0, 0.3);
+  color: #D2B48C;
+  border: 1px solid rgba(210, 180, 140, 0.3);
+  border-radius: 12px;
+  padding: 2rem;
+  margin: 20px 31px;
+  text-align: center;
+}
+
+.card {
+  cursor: pointer;
+}
+
+.authorInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+@media (max-width: 1350px) {
+  .cardsGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1024px) {
+  .cardsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .searchBar { width: 320px; }
+}
+
+@media (max-width: 640px) {
+  .cardsGrid {
+    grid-template-columns: 1fr;
+  }
+  .searchBar { width: 100%; }
+}
+

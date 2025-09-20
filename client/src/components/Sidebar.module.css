@@ -1,0 +1,143 @@
+.sidebar {
+  position: fixed;    
+  top: 0;
+  left: 0;
+  height: 100vh;            
+  width: 8%;
+  background: rgba(85, 0, 31, 0.881); /* Caput Mortuum translucent */
+  border-right: 1px solid rgba(210, 180, 140, 0.25); /* Tan border */
+  backdrop-filter: blur(12px);
+  display: flex;
+  flex-direction: column;
+  transition: width 0.3s ease;
+  align-items: center;
+  z-index: 100;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.toggleSidebar {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 28px;
+  margin: 16px;
+  cursor: pointer;
+  align-self: center;
+}
+
+.dashboardLogo {
+  width: 120px;
+  filter: brightness(0) invert(1);
+  transition: opacity 0.3s ease;
+}
+
+.sidebar.closed .dashboardLogo {
+  opacity: 0;
+  height: 0;
+  margin: 0;
+}
+
+.sidebarNav {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+  width: 100%;
+  gap:10px;
+}
+
+.sidebarNav a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  color: #D2B48C; /* Tan */
+  text-decoration: none;
+  font-size: 15px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  transition: background 0.3s ease, color 0.3s ease, border 0.3s ease;
+  font-family: 'Playfair Display', serif;
+  width: 100%;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.sidebarNav a span{
+  box-sizing: border-box;
+}
+
+.sidebarNav a:hover {
+  background: rgba(210, 180, 140, 0.15);
+  color: #fff;
+  box-sizing: border-box;
+}
+
+.sidebar.closed {
+  width: 4%;
+  height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.sidebar.closed .sidebarNav a span {
+  display: none;
+}
+
+.sidebar.closed .sidebarNav a {
+  justify-content: center;
+  padding: 10px 12px;
+}
+
+.sidebar.closed .sidebarNav {
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  padding-top: 40px; 
+  height: 100%;
+  gap: 40px;
+}
+
+.navIcon {
+  align-content: start;
+  width: 28px;
+  height: 28px;
+  filter: drop-shadow(0 0 4px rgba(210, 180, 140, 0.6));
+  opacity: 0.95;
+}
+
+.sidebarNav a:last-child {
+  margin-top: 40%;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 1000px) {
+  .sidebar.open .sidebarNav a span {
+    display: none;
+  }
+
+  .sidebar.open .sidebarNav a{
+    padding: 10px 12px;
+    justify-content: center;
+  }
+
+  .sidebarNav{
+    gap: 40px;
+  }
+
+  .toggleSidebar{
+    display: none;
+  }
+
+  .dashboardLogo{
+    display: none;
+  }
+
+  .sidebar.closed{
+    width: 8%;
+  }
+}
+

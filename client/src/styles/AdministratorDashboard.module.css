@@ -1,0 +1,138 @@
+.adminDashboard {
+  min-height: 100vh;
+  display: flex;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  background: url("../assets/dashboard_background.jpg") no-repeat center center;
+  background-size: cover;
+}
+
+.dashboardContentOpen{
+  flex-grow: 1;
+  padding: 40px 20px;
+  overflow-y: auto;
+  margin-left: 8%;
+  transition: margin-left 0.3s ease;
+  width: 92%;
+}
+
+.dashboardContentClosed{
+  flex-grow: 1;
+  padding: 40px 20px;
+  overflow-y: auto;
+  margin-left: 4%;
+  transition: margin-left 0.3s ease;
+  width: 96%;
+}
+
+.dashboardTitle {
+  font-size: 40px;
+  margin-bottom: 60px;
+  margin-top: 40px;
+  color: #D2B48C; /* Tan */
+  text-align: center;
+  text-shadow: 0 0 6px rgba(13, 8, 0, 0.7), 2px 2px 5px rgba(0,0,0,0.8);
+}
+
+.highlight {
+  color: #fff;
+  font-style: italic;
+  text-shadow: 0 0 6px rgba(13, 8, 0, 0.7), 2px 2px 5px rgba(0,0,0,0.6);
+}
+
+.section {
+  margin-bottom: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+}
+
+.section h2 {
+  margin: 0 0 20px 0;
+  font-size: 26px;
+  color: #D2B48C;
+  text-shadow: 0 0 6px rgba(13, 8, 0, 0.7), 2px 2px 5px rgba(0,0,0,0.8);
+}
+
+.slide {
+  flex: 0 0 100%;
+  display: flex;
+  gap: 20px;
+  justify-content: start;
+  padding: 0 31px;
+  box-sizing: border-box;
+}
+
+.slide:has(.emptyState) {
+  justify-content: center;
+}
+
+.card {
+  flex: 1;
+  min-width: 250px;
+  max-width: 400px;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(250, 219, 171, 0.881);
+  backdrop-filter: blur(14px);
+  border-radius: 16px;
+  padding: 20px 24px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+  box-sizing: border-box;
+  transition: transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  filter: drop-shadow(0 0 4px rgba(210, 180, 140, 0.6));
+}
+
+.card:hover { 
+  transform: translateY(-4px); 
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.card h3 { 
+  margin: 0 0 8px 0; 
+  font-size: 20px; 
+  color: rgba(85, 0, 31, 0.881); 
+  text-align: center;
+}
+
+.card p { 
+  margin: 0; 
+  font-size: 15px; 
+  text-align: center;
+  color: #ffffff;
+}
+
+.loading {
+  text-align: center;
+  color: #D2B48C;
+  font-size: 18px;
+  padding: 40px;
+  font-style: italic;
+}
+
+.emptyState {
+  text-align: center;
+  justify-self: center;
+  color: #ffffff;
+  text-shadow: 2px 2px 5px rgb(255, 255, 255);
+  font-size: 16px;
+  padding: 40px;
+  font-style: italic;
+  background: rgba(0, 0, 0, 0.6);
+  border: 1px dashed rgba(210, 180, 140, 0.3);
+  border-radius: 12px;
+}
+
+@media (max-width: 1000px) {
+  .dashboardContentClosed{
+    margin-left: 8%;
+    transition: margin-left 0.3s ease;
+    width: 92%;
+  }
+}
+

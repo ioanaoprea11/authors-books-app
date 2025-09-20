@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\AuthorsBooksApp.API.props" />
+</Project>
