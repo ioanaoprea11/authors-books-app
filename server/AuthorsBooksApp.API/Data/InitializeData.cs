@@ -8,7 +8,7 @@ namespace AuthorsBooksApp.API.Data
     {
         public static async Task SeedDataAsync(AppDbContext context)
         {
-            // Genres (exact datele din poza ta)
+            
             if (!await context.Genres.AnyAsync())
             {
                 var genres = new[]
@@ -33,7 +33,7 @@ namespace AuthorsBooksApp.API.Data
                 context.Genres.AddRange(genres);
             }
 
-            // Nationalities (exact datele din poza ta)
+            
             if (!await context.Nationalities.AnyAsync())
             {
                 var nationalities = new[]

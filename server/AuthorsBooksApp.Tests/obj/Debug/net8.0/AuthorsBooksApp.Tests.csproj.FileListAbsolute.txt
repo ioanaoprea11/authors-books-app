@@ -165,3 +165,4 @@ C:\Users\40768\authors-books-app\server\AuthorsBooksApp.Tests\obj\Debug\net8.0\r
 C:\Users\40768\authors-books-app\server\AuthorsBooksApp.Tests\obj\Debug\net8.0\AuthorsBooksApp.Tests.pdb
 C:\Users\40768\authors-books-app\server\AuthorsBooksApp.Tests\obj\Debug\net8.0\AuthorsBooksApp.Tests.genruntimeconfig.cache
 C:\Users\40768\authors-books-app\server\AuthorsBooksApp.Tests\obj\Debug\net8.0\ref\AuthorsBooksApp.Tests.dll
+C:\Users\40768\authors-books-app\server\AuthorsBooksApp.Tests\obj\Debug\net8.0\AuthorsBooksApp.Tests.sourcelink.json

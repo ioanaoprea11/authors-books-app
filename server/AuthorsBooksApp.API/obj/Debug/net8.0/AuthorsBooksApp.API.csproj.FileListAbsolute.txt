@@ -168,3 +168,4 @@ C:\Users\40768\authors-books-app\server\AuthorsBooksApp.API\obj\Debug\net8.0\ref
 C:\Users\40768\authors-books-app\server\AuthorsBooksApp.API\obj\Debug\net8.0\AuthorsBooksApp.API.pdb
 C:\Users\40768\authors-books-app\server\AuthorsBooksApp.API\obj\Debug\net8.0\AuthorsBooksApp.API.genruntimeconfig.cache
 C:\Users\40768\authors-books-app\server\AuthorsBooksApp.API\obj\Debug\net8.0\ref\AuthorsBooksApp.API.dll
+C:\Users\40768\authors-books-app\server\AuthorsBooksApp.API\obj\Debug\net8.0\AuthorsBooksApp.API.sourcelink.json
